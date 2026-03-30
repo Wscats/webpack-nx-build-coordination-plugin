@@ -1,9 +1,43 @@
-node_modules
-dist
-tmp
-npm-debug.log*
-.package.json
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
 
-# Lock files shouldn't be committed for libraries https://stackoverflow.com/a/40206145
-yarn.lock
-package-lock.json
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/
