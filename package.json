@@ -4,14 +4,17 @@
   "description": "Use to coordinate the compiling of the libs and the webpack linking.",
   "main": "dist/src/index.js",
   "engines": {
-    "node": ">=10.x.x"
+    "node": ">=18.0.0"
   },
   "scripts": {
     "build": "rm -rf dist && tsc -b",
     "prepublish": "npm run build",
     "lint": "eslint src --ext .ts,.tsx,.js,.jsx --fix",
     "test": "jest --coverage",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "lint:check": "eslint . --ext .ts,.tsx,.js,.jsx",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "repository": {
     "type": "git",
@@ -42,5 +45,6 @@
   "devDependencies": {
     "@types/node": "14.14.33",
     "typescript": "~4.1.4"
-  }
+  },
+  "author": "wscats (https://github.com/wscats)"
 }
